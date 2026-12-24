@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PokePilot AI</string>
+    <string name="accessibility_desc">Permite que o PokePilot AI realize toques automáticos no emulador quando ativado pelo usuário. O Kill Switch sempre bloqueia e desliga o serviço.</string>
+</resources>
